@@ -4,6 +4,7 @@
 
 - [最新安装包](https://github.com/chinacaiqina-cell/rexroth-ai-assistant-releases/releases/latest)
 - 首次安装后，从 Windows 托盘设置中点击「检查软件更新」，无需 GitHub 账号或个人密钥。
+- 首次配置 DeepSeek 时，在托盘设置将模型名称改为 `deepseek-flash`（旧版预填的 `deepseek-chat` 已退役；参见 [DeepSeek 官方模型说明](https://api-docs.deepseek.com/quick_start/pricing/)）。只更改模型时，已保存的 API Key 留空、不勾选清除即可保留；已正常使用的配置无需更改。
 - 独立开发项目，非 Bosch Rexroth 官方产品。仅对已验证的离线工程对象进行原生读写；不直接连接、启动或下载 PLC。
 - 目前为技术预览版，安装前请核对发布资产 SHA-256，实际工程使用前应完成独立离线验收。
 
